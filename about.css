@@ -1,0 +1,157 @@
+body {
+            background-color: #e8ecef; /* Matches the light grayish-blue background */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #1a1a1a;
+            line-height: 1.8;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            max-width: 1100px; /* Constrains the width of the text like in the image */
+            width: 100%;
+            padding: 20px;
+            margin-left: 300px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-top: 0;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            font-weight: 700;
+            margin-top: 60px;
+            margin-bottom: 25px;
+        }
+
+        p {
+            font-size: 1rem;
+            margin-bottom: 20px;
+            color: #2c3035; /* Slightly muted text color for paragraphs */
+        }
+        body {
+    margin: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 40px;
+    background-color: #f0f2f5; 
+    border-bottom: 1px solid #e2e4e7;
+}
+
+.logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 12px;
+    height: 12px;
+    background-color: #1a1a1a;
+    position: relative;
+    transform: rotate(0deg);
+}
+
+.logo-icon::after {
+    content: '';
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background-color: #1a1a1a;
+    top: -4px;
+    right: -4px;
+}
+
+.brand-name {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a1a;
+    letter-spacing: -0.5px;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #0061ff;
+}
+
+.nav-links a.active-link {
+    color: #0061ff;
+    border-bottom: 2px solid #0061ff;
+    padding-bottom: 2px;
+}
+.site-footer {
+    background-color: #d1d9e9; 
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #1a1a1b;
+    font-weight: 500;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.social-circle {
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.copyright {
+    font-size: 0.9rem;
+    color: #4b5563;
+}
+
+@media (max-width: 850px) {
+    .contact-grid { grid-template-columns: 1fr; gap: 40px; }
+}
+.btn-submit a{
+    text-decoration: none;
+    color:white;
+}
